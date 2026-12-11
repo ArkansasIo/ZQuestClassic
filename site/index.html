@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="ZQuest Classic — an open-source NES-style adventure game engine and quest editor.">
+  <title>ZQuest Classic | ArkansasIo</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1020;--panel:#151e32;--line:#293650;--gold:#f4c66a;--muted:#b6c2d5}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1b2b49 0,#0b1020 58%);color:#f5f7fb;font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+    main{max-width:980px;margin:auto;padding:64px 24px}header{text-align:center;padding:48px 20px 56px}
+    .eyebrow{color:var(--gold);letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;font-weight:700}
+    h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.05;margin:14px 0}header p{max-width:680px;margin:18px auto;color:var(--muted);font-size:1.1rem}
+    .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+    a.button{display:inline-block;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:700;background:var(--gold);color:#1b1b1b}
+    a.secondary{background:transparent;color:#f5f7fb;border:1px solid #60708b}
+    section{background:rgba(21,30,50,.88);border:1px solid var(--line);border-radius:16px;padding:26px;margin:18px 0}
+    h2{margin:0 0 12px;color:var(--gold)}p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .tile{border:1px solid var(--line);border-radius:12px;padding:18px}.tile h3{margin:0 0 8px}
+    a{color:#f4c66a}footer{text-align:center;color:#8492a9;padding:28px 0 10px;font-size:.9rem}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">ArkansasIo · Open-source game development</div>
+    <h1>ZQuest Classic</h1>
+    <p>A classic top-down adventure game engine inspired by the original NES-era Zelda games. Build quests, explore community-made adventures, and experiment with browser-based tools.</p>
+    <div class="actions">
+      <a class="button" href="https://web.zquestclassic.com/play/">Play in browser</a>
+      <a class="button secondary" href="https://web.zquestclassic.com/create/">Open quest editor</a>
+      <a class="button secondary" href="https://github.com/ArkansasIo/ZQuestClassic">View source</a>
+    </div>
+  </header>
+  <section>
+    <h2>Project overview</h2>
+    <p>This repository is a fork of ZQuest Classic, a native C++ game engine and quest editor. GitHub Pages hosts this project landing page; it does not compile or host the native desktop engine binaries.</p>
+    <div class="grid">
+      <div class="tile"><h3>Quest player</h3><p>Launch the experimental browser player and try supported quests.</p><a href="https://web.zquestclassic.com/play/">Launch player →</a></div>
+      <div class="tile"><h3>Quest editor</h3><p>Open the browser-based editor to create and edit classic-style adventures.</p><a href="https://web.zquestclassic.com/create/">Launch editor →</a></div>
+      <div class="tile"><h3>Documentation</h3><p>Read project documentation and development/build instructions.</p><a href="https://github.com/ArkansasIo/ZQuestClassic/tree/main/docs">Browse documentation →</a></div>
+    </div>
+  </section>
+  <section>
+    <h2>Build and contribute</h2>
+    <p>The engine is a substantial C++/CMake project. See the repository README and build guide for supported platforms, dependencies, and contribution instructions.</p>
+    <p><a href="https://github.com/ArkansasIo/ZQuestClassic/blob/main/README.md">README</a> · <a href="https://github.com/ArkansasIo/ZQuestClassic/blob/main/docs/building.md">Build guide</a> · <a href="https://github.com/ArkansasIo/ZQuestClassic/blob/main/CONTRIBUTING.md">Contributing</a></p>
+  </section>
+  <footer>© ArkansasIo · ZQuest Classic is licensed under GPL-3.0. See the repository LICENSE.</footer>
+</main>
+</body>
+</html>
